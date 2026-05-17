@@ -62,7 +62,7 @@ const Hero = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent"></div>
                 <div className="z-10 text-center p-8">
                   <p className="label opacity-60 mb-2">Featured Item</p>
-                  <h3 className="text-2xl font-serif">Men's Madhubani Printed Khadi Silk Kurta</h3>
+                  <h3 className="text-2xl font-serif">Men&apos;s Madhubani Printed Khadi Silk Kurta</h3>
                   <div className="w-12 h-[1px] bg-primary mx-auto my-4"></div>
                   <p className="label font-bold text-primary">Rs. 929</p>
                 </div>

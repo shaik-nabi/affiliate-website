@@ -16,7 +16,7 @@ export default function Home() {
         <div className="container">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
             <div className="max-w-2xl">
-              <h4 className="label text-primary mb-4">Men's Collection</h4>
+              <h4 className="label text-primary mb-4">Men&apos;s Collection</h4>
               <h2 className="text-5xl font-serif mb-6 leading-tight">
                 Refined Layers for <br />
                 <span className="italic font-light text-foreground/80">Everyday Confidence</span>
@@ -25,7 +25,7 @@ export default function Home() {
             </div>
             
             <button className="label group flex items-center gap-2 text-primary hover:text-foreground transition-colors">
-              Explore Men's Wear <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              Explore Men&apos;s Wear <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </button>
           </div>
 
@@ -44,7 +44,7 @@ export default function Home() {
         <div className="container">
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
             <div className="max-w-2xl">
-              <h4 className="label text-primary mb-4">Women's Collection</h4>
+              <h4 className="label text-primary mb-4">Women&apos;s Collection</h4>
               <h2 className="text-5xl font-serif mb-6 leading-tight">
                 Timeless Elegance & <br />
                 <span className="italic font-light text-foreground/80">Breathable Comfort</span>
@@ -53,7 +53,7 @@ export default function Home() {
             </div>
             
             <button className="label group flex items-center gap-2 text-primary hover:text-foreground transition-colors">
-              Explore Women's Wear <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              Explore Women&apos;s Wear <ArrowUpRight size={16} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </button>
           </div>
 
